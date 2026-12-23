@@ -64,31 +64,31 @@ export const profile = {
     alt: 'Kaleb Rodriguez in a suit, sitting on the edge of a fountain on a university campus',
   },
   tagline:
-    'High-school researcher studying neurodegeneration and building software that reaches real users.',
+    'High-school senior in Tampa studying neurodegeneration and building software for the people living with it.',
   intro:
-    'I split my time between the questions behind neurodegenerative disease and the tools that help people live with it — protein purification and mitophagy pathways on one screen, and assistive software on the other. I am a dual-enrollment student at the University of South Florida, Hillsborough College, and the University of Florida, graduating high school in 2027.',
+    'I split my time between the questions behind neurodegenerative disease and the tools that help people live with it. This year that has meant testing whether Parkinson’s EEG markers hold up across datasets, purifying proteins at USF, and building apps for dementia care and dual-enrollment students. I take college courses at USF, the University of Florida, and Hillsborough College, and graduate high school in May 2027.',
 }
 
 export const focusAreas = [
   {
     label: 'Neurodegeneration',
     detail:
-      'Parkinson’s mitophagy (PINK1/Parkin) — a published scoping review — plus CJD bibliometrics and how error-based learning maps onto neuronal circuits.',
+      'Parkinson’s EEG markers, a review preprint on PINK1/Parkin mitophagy, and biomarkers for rapidly progressive dementias.',
   },
   {
     label: 'Computational biology',
     detail:
-      'Protein language models for peptide activity, omics analysis through NASA GeneLab, and NLP for health-misinformation detection.',
+      'Protein language models for peptide activity, EEG analysis, and NLP for harmful health claims.',
   },
   {
     label: 'Wet lab',
     detail:
-      'Expressing and purifying elastin-like polypeptide fusion proteins for drug delivery and regenerative medicine at the USF Koria Lab.',
+      'Purifying fusion proteins for drug delivery, and now light-based monitoring of blood flow in the brain.',
   },
   {
     label: 'Assistive technology',
     detail:
-      'Software people actually use: dementia companionship, medication adherence, posture correction, and verified service tracking.',
+      'Apps for dementia care, medication reminders, and posture.',
   },
 ]
 
@@ -117,47 +117,24 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'neuropd',
-    name: 'NeuroPD',
-    status: 'active',
-    kind: 'Open-source research pipeline',
-    featured: true,
-    summary:
-      'A reproducible pipeline testing whether interpretable resting-state EEG features for Parkinson’s disease generalize across independent datasets and recording systems.',
-    detail:
-      'NeuroPD is built for research reuse: participant-level train/test isolation, frozen external validation, and leakage-prevention safeguards so claimed biomarkers can be stress-tested instead of overfit. Published with a formal CITATION.cff so other labs can cite and extend the work.',
-    highlights: [
-      'Cross-dataset EEG biomarker validation for Parkinson’s',
-      'Participant-level isolation and frozen external validation',
-      'Leakage-prevention safeguards for honest generalization tests',
-      'CITATION.cff for formal research reuse',
-    ],
-    stack: ['Python', 'EEG', 'Validation', 'Open science'],
-    link: 'https://github.com/kalebrodriguez/neuropd',
-    links: [
-      { label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/neuropd' },
-    ],
-  },
-  {
     id: 'clearcredit',
     name: 'ClearCredit',
     status: 'active',
-    kind: 'Platform · Florida dual enrollment',
+    kind: 'Founder · Florida dual enrollment',
     summary:
-      'A full-stack degree-audit tool that maps HCC, USF, and AP credit against all 21 HCC AA/AS pathways in real time — so dual-enrollment students can see where they actually stand.',
+      'Shows dual-enrollment students how their AP, HCC, USF, and UF credits combine, and what is still missing from a degree.',
     detail:
-      'ClearCredit merges Florida dual-enrollment credit into one dashboard and includes a “Pick My Best Fit” algorithm that scores degree programs against a student’s existing credits. Built with React, Supabase, and Vite; awaiting launch at Middleton High School with planned expansion across Hillsborough County Public Schools.',
+      'Dual-enrollment students earn credit in several places at once, and no single tool shows how it fits together. ClearCredit maps those credits by institution, from typed courses or uploaded transcripts. There is a live web app and a Swift iOS app, with 25+ student beta testers and a district-wide launch targeted for spring 2027.',
     highlights: [
-      'Maps credit against all 21 HCC AA/AS degree pathways',
-      '“Pick My Best Fit” program-scoring algorithm',
-      'Live app for Florida dual-enrollment students',
-      'Planned school / district rollout',
+      'Combines AP, HCC, USF, and UF credit by institution',
+      '25+ student beta testers',
+      'District-wide launch targeted for spring 2027',
     ],
-    stack: ['React', 'Supabase', 'Vite', 'Degree audit'],
+    stack: ['Swift', 'React', 'FastAPI', 'Supabase'],
     link: 'https://clearcredit.vercel.app',
     links: [
       { label: 'Open live app', href: 'https://clearcredit.vercel.app' },
-      { label: 'GitHub', href: 'https://github.com/kalebrodriguez/clearcredit' },
+      { label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/clearcredit' },
     ],
   },
   {
@@ -168,12 +145,12 @@ export const projects: Project[] = [
     summary:
       'An AI daily companion for people living with dementia, paired with a live dashboard that keeps family caregivers in the loop.',
     detail:
-      'Voice reminders, fall detection, and real-time patient–caregiver sync — designed to run without a traditional backend so families can actually deploy it. Took first place at a startup pitch competition.',
+      'Voice reminders, fall detection, and real-time patient–caregiver sync — designed to run without a traditional backend so families can actually deploy it. Won 1st Place and Best Presenter in the Health and Wellness track at the 2026 Amgen STEM Entrepreneurship Camp, where I was technical lead of a five-person team.',
     highlights: [
       'Caregiver dashboard with live patient sync',
       'Voice reminders and fall detection',
       'Runs without a heavyweight backend',
-      'Pitch-competition winner',
+      '1st Place and Best Presenter, Amgen STEM Entrepreneurship Camp',
     ],
     stack: ['TypeScript', 'RAG', 'Cloudflare Pages'],
     link: 'https://github.com/kalebrodriguez/digital-twin-1',
@@ -229,12 +206,12 @@ export const projects: Project[] = [
     summary:
       'A privacy-first browser extension that turns what you read and watch online into spaced-repetition flashcards.',
     detail:
-      'Cramb keeps retention in the background: it converts online reading and viewing into spaced-repetition cards without shipping your browsing history to a server. Live demo is up; Chrome Web Store submission is pending review.',
+      'Cramb keeps retention in the background: it converts online reading and viewing into spaced-repetition cards without shipping your browsing history to a server. Cards are scheduled with FSRS and can be written by a local model, so nothing has to leave the browser.',
     highlights: [
       'Privacy-first spaced repetition',
       'Converts reading/watching into flashcards automatically',
       'Live demo available',
-      'Chrome Web Store review pending',
+      'FSRS scheduling and Anki export',
     ],
     stack: ['Browser extension', 'Spaced repetition'],
     link: 'https://kalebrodriguez.github.io/cramb-extension',
@@ -272,11 +249,34 @@ export const projects: Project[] = [
 // status: published | ongoing | completed
 export const research: ResearchItem[] = [
   {
+    id: 'neuropd',
+    title: 'NeuroPD: do Parkinson’s EEG biomarkers generalize across datasets?',
+    status: 'ongoing',
+    meta: 'Lead researcher · Open source',
+    org: 'Independent',
+    link: 'https://kalebrodriguez.github.io/NeuroPD/',
+    linkLabel: 'Open the research site',
+    plain:
+      'An open-source pipeline testing whether interpretable EEG markers of Parkinson’s disease hold up across 4 independent cohorts and 329 participants.',
+    detail:
+      'The strongest signal turned out to be where a recording was made, not whether the person had Parkinson’s: the same features identify the recording site with an AUC of 0.92 to 0.95. The disease signal did transfer to the largest held-out cohort (AUC 0.73), but not to a smaller one. It is a research tool, not a medical device.',
+    highlights: [
+      '4 cohorts, 329 participants',
+      '9 pre-registered tests with frozen external validation',
+      'Participant-level splits to prevent data leakage',
+      'Every committed result can be reproduced from the repository',
+    ],
+    links: [
+      { label: 'Open the research site', href: 'https://kalebrodriguez.github.io/NeuroPD/' },
+      { label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/neuropd' },
+    ],
+  },
+  {
     id: 'mitophagy',
     title:
       'Nanoparticle-mediated modulation of the PINK1/Parkin mitophagy pathway in Parkinson’s disease',
     status: 'published',
-    meta: 'Scoping review · Penn NRC 2026',
+    meta: 'Scoping review · 3 conference posters',
     org: 'ThinkNeuro',
     link: 'https://doi.org/10.21203/rs.3.rs-10308858/v1',
     linkLabel: 'Read the paper',
@@ -285,12 +285,12 @@ export const research: ResearchItem[] = [
       alt: 'Kaleb Rodriguez presenting his PINK1/Parkin mitophagy poster at the National Research Conference at Penn',
     },
     plain:
-      'A scoping review of whether nanoparticles that target damaged mitochondria could restore the cell’s quality-control system (mitophagy) that fails in Parkinson’s disease. Presented at the 2026 National Research Conference at Penn.',
+      'A scoping review of whether nanoparticles that target damaged mitochondria could restore the cell’s quality-control system (mitophagy) that fails in Parkinson’s disease.',
     detail:
-      'Co-authored preprint on Research Square examining nanoparticle strategies aimed at the PINK1/Parkin mitophagy pathway. The work synthesizes published evidence on mitochondrial quality control in Parkinson’s and was presented at NRCP at the University of Pennsylvania.',
+      'Co-authored preprint on Research Square examining nanoparticle strategies aimed at the PINK1/Parkin mitophagy pathway. The work synthesizes published evidence on mitochondrial quality control in Parkinson’s and was presented as a poster at IEEE MIT URTC, the National Research Conference at Penn, and SDSU SCCURS.',
     highlights: [
       'Research Square preprint with DOI',
-      'Presented at the National Research Conference at Penn (2026)',
+      'Posters at IEEE MIT URTC, NRC at Penn, and SDSU SCCURS (2026)',
       'Focus: PINK1/Parkin mitophagy in Parkinson’s',
       'Collaborative ThinkNeuro authorship',
     ],
@@ -312,7 +312,7 @@ export const research: ResearchItem[] = [
     link: 'https://doi.org/10.6084/m9.figshare.33115934',
     linkLabel: 'View on Figshare',
     plain:
-      'Investigated how closely machine-learning models resemble neuronal mechanisms behind error-based learning and memory. Presented at the 2026 NYC Neuromodulation Conference and the Neurology World Conference; pending publication.',
+      'Investigated how closely machine-learning models resemble neuronal mechanisms behind error-based learning and memory. A featured abstract and poster at the 2026 International NYC Neuromodulation Conference.',
     detail:
       'First-author work evaluating operational parallels between dopaminergic / acetylcholinergic mechanisms and biologically-informed ML models. Presented after a ThinkNeuro Spring Research Symposium poster and oral defense; Figshare DOI available while journal publication is pending.',
     highlights: [
@@ -363,301 +363,193 @@ export const research: ResearchItem[] = [
     title: 'Predicting hemolytic peptide activity with protein language models',
     status: 'ongoing',
     meta: 'Computational biology · USF Cheng Lab',
-    org: 'USF Cheng Lab',
+    org: 'USF Taneja College of Pharmacy',
     plain:
-      'Applying ESM2-8M protein language model embeddings to predict whether a peptide will rupture red blood cells, running the full pipeline locally under Prof. Feng Cheng.',
+      'Using the ESM-2 protein language model to predict whether a peptide will rupture red blood cells, across 800+ sequences, under Prof. Feng Cheng.',
     detail:
-      'Binary classification of hemolytic peptide activity from ESM2-8M embeddings, with a developing proposal on residue-level attribution methods for ESM2-based classifiers. Research assistant work in the USF Cheng Lab (currently on hiatus from active lab time per schedule).',
-    highlights: [
-      'ESM2-8M embeddings for peptide activity',
-      'Local end-to-end ML pipeline',
-      'Residue-level attribution methods in proposal',
-      'PI: Prof. Feng Cheng',
-    ],
+      'The first study built an ESM-2 8M pipeline that classifies hemolytic activity. I now lead a second one asking whether the model’s attributions can point to substitutions that make a peptide safer without weakening it.',
+    highlights: ['ESM-2 8M pipeline over 800+ peptide sequences', 'Second study pre-registered before analysis'],
     links: [],
   },
   {
     id: 'health-misinfo',
-    title: 'Detecting health misinformation on social media',
+    title: 'Rating health claims by harm, not just accuracy',
     status: 'ongoing',
-    meta: 'Natural language processing',
-    org: 'Oakland University',
+    meta: 'Natural language processing · Oakland University',
+    org: 'Oakland University NLP Lab',
     plain:
-      'NLP research on detecting and tracing health-misinformation propagation on social media — building classification models on iteratively refined annotated datasets with Dr. Weicheng Ma.',
+      'A benchmark that rates health claims by how much they could hurt a vulnerable reader, not only by whether they are true.',
     detail:
-      'Remote research assistantship focused on unreliable health claims online. Models leverage prior biomedical ML experience and iteratively refined annotations to flag misinformation and study how it spreads.',
-    highlights: [
-      'Health-misinformation classification',
-      'Social-media propagation analysis',
-      'Iteratively annotated training data',
-      'PI: Dr. Weicheng Ma',
-    ],
+      'I proposed the direction and lead the work with a graduate mentor in Dr. Weicheng Ma’s lab. We screened roughly 150,000 English fact-checks down to 199 candidates for expert review.',
+    highlights: ['Proposed and leads the research direction', 'About 150,000 records screened to 199 candidates'],
     links: [],
   },
 ]
 
 // Newest first. Dates only where they are publicly confirmed.
 export const updates: Update[] = [
-  {
-    id: 'mhacks',
-    date: 'Oct 2026',
-    source: 'MHacks',
-    title: 'Built One Market at MHacks in Ann Arbor: a real-time market of 1M persistent trading actors on SpacetimeDB',
-    href: 'https://one-market.tech',
-  },
-  {
-    id: 'nrcp',
-    date: '2026',
-    source: 'Penn NRC',
-    title: 'Presented my PINK1/Parkin mitophagy scoping review at the National Research Conference at Penn',
-    href: 'https://doi.org/10.21203/rs.3.rs-10308858/v1',
-  },
-  {
-    id: 'amgen',
-    date: 'Jul 2026',
-    source: 'Amgen',
-    title: 'DigitalTwin took 1st Place and Best Presenter at the Amgen STEM Entrepreneurship Camp pitch competition',
-    href: 'https://github.com/kalebrodriguez/digital-twin-1',
-  },
-  {
-    id: 'koria',
-    date: 'Jun 2026',
-    source: 'USF',
-    title: 'Joined the USF Koria Lab as a laboratory research assistant working on ELP fusion proteins',
-  },
-  {
-    id: 'mit',
-    date: 'May 2026',
-    source: 'MIT CSAIL',
-    title: 'Selected for the Mantis AI Rising Scholars program under Prof. Manolis Kellis',
-  },
-  {
-    id: 'neuromod',
-    date: '2026',
-    source: 'NYC Neuromodulation',
-    title: 'Presented first-author work on ML and dopaminergic / acetylcholinergic learning mechanisms',
-    href: 'https://doi.org/10.6084/m9.figshare.33115934',
-  },
+  { id: 'sccurs', date: 'Nov 2026', source: 'SDSU SCCURS', title: 'Presented the PINK1/Parkin mitophagy poster at SCCURS', href: 'https://doi.org/10.21203/rs.3.rs-10308858/v1' },
+  { id: 'mhacks', date: 'Oct 2026', source: 'MHacks', title: 'Built One Market, a real-time market of 1M trading actors, at MHacks', href: 'https://one-market.tech' },
+  { id: 'tropics', date: 'Sep 2026', source: 'USF', title: 'Joined the TROPICS Lab to work on measuring blood flow in the brain with light' },
+  { id: 'amgen', date: 'Jun 2026', source: 'Amgen', title: 'DigitalTwin won 1st Place and Best Presenter at the Amgen STEM Entrepreneurship Camp', href: 'https://github.com/kalebrodriguez/digital-twin-1' },
 ]
 
 export const experience: ExperienceItem[] = [
   {
-    id: 'koria-lab',
-    org: 'USF Koria Lab — College of Engineering',
-    role: 'Laboratory Research Assistant',
-    period: 'Jun 2026 — Present',
-    note: 'Wet-lab research on elastin-like polypeptide (ELP) fusion proteins for drug delivery and regenerative medicine under Dr. Piyush Koria.',
-    detail:
-      'Bacterial protein expression, cell lysis via sonication, purification by inverse transition cycling (ITC), gel electrophoresis, and buffer prep in the Protein Engineering & Dynamic Living Systems Lab.',
-    highlights: [
-      'ELP fusion proteins for drug delivery',
-      'Expression, sonication, ITC purification',
-      'PI: Dr. Piyush Koria',
-    ],
-  },
-  {
-    id: 'cheng-lab',
-    org: 'USF Cheng Lab — Computational Biology',
+    id: 'tropics-lab',
+    org: 'USF TROPICS Lab',
     role: 'Research Assistant',
-    period: 'Jan 2026 — Present',
-    note: 'Protein language models for hemolytic peptide activity prediction under Prof. Feng Cheng (currently on hiatus from active lab scheduling).',
-    detail:
-      'Apply ESM2-8M embeddings to binary hemolytic-activity classification and develop a computational proposal on residue-level attribution for ESM2-based peptide classifiers.',
-    highlights: [
-      'ESM2-based peptide classifiers',
-      'Local ML pipeline ownership',
-      'PI: Prof. Feng Cheng',
-    ],
-  },
-  {
-    id: 'mit-csail',
-    org: 'MIT CSAIL — Mantis AI Rising Scholars',
-    role: 'Research Scholar',
-    period: 'May 2026 — Present',
-    note: 'Selected for MIT CSAIL’s Mantis AI Rising Scholars program under Prof. Manolis Kellis.',
-    detail:
-      'Contribute to the Mantis Visual Data Science Platform for AI-driven analysis of medical, biological, and scientific datasets — mapping research datasets (including ESM2 embeddings and literature corpora) onto the platform and working across full-stack, ML, and visualization workflows.',
-    highlights: [
-      'Program lead: Prof. Manolis Kellis',
-      'Mantis Visual Data Science Platform',
-      'Medical / biological dataset cartography',
-    ],
+    period: 'Sep 2026 to present',
+    note: 'Software for a light-based, non-invasive way to monitor blood flow in the brain.',
+    detail: 'I work with Dr. Ashwin Parthasarathy on pathlength-resolved diffuse correlation spectroscopy, developing interface and software tools for the lab’s system.',
+    highlights: ['Pathlength-resolved diffuse correlation spectroscopy', 'Interface and software tools for the instrument'],
   },
   {
     id: 'oakland',
-    org: 'Oakland University — NLP Research Lab',
-    role: 'Research Assistant',
-    period: 'Apr 2026 — Present',
-    note: 'Health-misinformation detection and propagation research with Dr. Weicheng Ma.',
-    detail:
-      'Build classification models on annotated social-media datasets to flag unreliable health claims, drawing on prior biomedical ML experience.',
-    highlights: ['Health misinformation NLP', 'PI: Dr. Weicheng Ma'],
+    org: 'Oakland University NLP Lab',
+    role: 'Research Intern',
+    period: 'May 2026 to present',
+    note: 'Leading a benchmark that rates health claims by potential harm.',
+    detail: 'I proposed the direction and lead it with a graduate mentor in Dr. Weicheng Ma’s lab.',
+    highlights: ['Proposed and leads the project', 'About 150,000 fact-checks screened to 199 candidates'],
+  },
+  {
+    id: 'cheng-lab',
+    org: 'USF Taneja College of Pharmacy, Cheng Lab',
+    role: 'Student Researcher',
+    period: 'Feb 2026 to present',
+    note: 'Protein language models for predicting which peptides damage red blood cells.',
+    detail: 'I built an ESM-2 pipeline covering 800+ peptide sequences under Prof. Feng Cheng, and lead a second, pre-registered study.',
+    highlights: ['ESM-2 8M classification pipeline', 'Leading a follow-up attribution study'],
+  },
+  {
+    id: 'thinkneuro',
+    org: 'ThinkNeuro',
+    role: 'Research Associate',
+    period: 'Jan 2026 to present',
+    note: 'Promoted twice in nine months, from Spring Intern to Associate. On hiatus until January 2027.',
+    detail: 'I led 15+ student researchers through a bibliometric study of Creutzfeldt-Jakob disease and rapidly progressive dementia, and mentored groups whose abstracts were accepted at MIT IEEE URTC and the National Research Conference at Penn. I also built the MedAlert iOS app here.',
+    highlights: ['Led 15+ student researchers', 'Co-led a content program whose first cohort passed 200K views', 'Built MedAlert as a software engineering intern'],
+  },
+  {
+    id: 'mit-csail',
+    org: 'MIT CSAIL, Mantis Rising Scholars',
+    role: 'Research Intern',
+    period: 'May 2026 to Dec 2026',
+    note: 'Embeddings team for Mantis, a platform for exploring large scientific datasets.',
+    detail: 'I mapped biomedical datasets, including ESM-2 embeddings and NASA GeneLab expression data, onto the platform and developed a project on voice signatures in Alzheimer’s and Parkinson’s under Prof. Manolis Kellis.',
+    highlights: ['10+ merged pull requests', 'Mapped protein and gene-expression datasets'],
+  },
+  {
+    id: 'koria-lab',
+    org: 'USF College of Engineering, Koria Lab',
+    role: 'Lab Research Assistant',
+    period: 'Jun 2026 to Dec 2026',
+    note: 'Purified elastin-like polypeptide fusion proteins for drug delivery and regenerative medicine.',
+    detail: 'I ran bacterial expression, lysis by sonication, and inverse transition cycling, and prepared western blot gels and reagents, under Dr. Piyush Koria.',
+    highlights: ['20+ expressions and purifications across 30+ samples', 'Purification data used in a lab manuscript'],
   },
   {
     id: 'nasa-genelab',
     org: 'NASA GeneLab',
-    role: 'Student Research Intern',
-    period: 'Jun 2026 — Aug 2026',
-    note: 'Competitive bioinformatics and space-biology program analyzing omics datasets from spaceflight experiments.',
-    detail:
-      'Selected internship focused on biological responses to spaceflight conditions through GeneLab omics analysis workflows.',
+    role: 'Student Intern',
+    period: 'Jun 2026 to Aug 2026',
+    note: 'Bioinformatics and space biology program.',
+    detail: 'I analyzed omics datasets from spaceflight experiments.',
     highlights: ['Spaceflight omics analysis', 'Competitive selection'],
   },
   {
-    id: 'thinkneuro',
-    org: 'ThinkNeuro, LLC',
-    role: 'Research Intern, SE Intern & UGC Co-Lead',
-    period: 'Jan 2026 — Aug 2026',
-    note: 'Neuroscience research, MedAlert iOS engineering, and short-form science content reaching 100K+ views.',
-    detail:
-      'Helped lead a student neuroscience team through literature review, bibliometrics, and manuscript development; built MedAlert in Swift/SwiftUI; co-led UGC that drove ThinkNeuro’s digital presence past 100K views.',
-    highlights: [
-      'Published mitophagy scoping review contributor',
-      'MedAlert iOS app (Swift/SwiftUI)',
-      'UGC co-lead · 100K+ views',
-    ],
-  },
-  {
     id: 'adventhealth',
-    org: 'AdventHealth Tampa — Progressive Care Unit',
-    role: 'Clinical Support Assistant',
-    period: 'Dec 2025 — Aug 2026',
-    note: 'Support nursing staff with patient mobility, comfort rounds, and a safe care environment.',
-    detail:
-      'Hospital PCU volunteering focused on bedside support — mobility assistance, comfort rounds, and keeping the unit well stocked for nursing staff.',
-    highlights: ['Progressive Care Unit', 'Patient mobility & comfort rounds'],
+    org: 'AdventHealth Tampa, Progressive Care Unit',
+    role: 'Nursing Support Volunteer',
+    period: 'Dec 2025 to Jul 2026',
+    note: 'Bedside support for patients and nurses.',
+    detail: 'I helped nurses with patient mobility and comfort rounds, and kept the unit stocked.',
+    highlights: ['100 volunteer hours'],
   },
 ]
 
 export const leadership: ExperienceItem[] = [
   {
     id: 'back-on-track',
-    org: 'Back on Track America — Middleton Chapter',
-    role: 'Founder & Chapter Lead',
-    period: 'Dec 2025 — Present',
-    note: 'Founded the school chapter addressing food insecurity and homelessness; partner with Metropolitan Ministries.',
-    detail:
-      'Stand up a new campus chapter of a national nonprofit, run food-distribution events, and coordinate student volunteers for hunger-relief outreach.',
-    highlights: ['Founded the Middleton chapter', 'Metropolitan Ministries partnership'],
+    org: 'Back on Track, Middleton Chapter',
+    role: 'Founder and Lead',
+    period: 'Dec 2025 to present',
+    note: 'A chapter fighting food insecurity and homelessness, inspired by poverty I saw in Ethiopia.',
+    detail: 'I lead a weekly shelter breakfast where our team serves about 150 meals, roughly 8,000 over the past year.',
+    highlights: ['About 150 meals served each week', 'School food drive collected 120+ lbs'],
+  },
+  {
+    id: 'uoty',
+    org: 'United Orthodox Tewahedo Youth (UOTY) Florida',
+    role: 'Co-founder and Head of PR',
+    period: 'Jul 2020 to present',
+    note: 'Co-founded the Florida branch in 2020, after our church closed during the pandemic.',
+    detail: 'Weekly attendance grew from 12 to an average of 70 through flyers, short-form video, and guest speakers.',
+    highlights: ['200+ conferences and 25+ festivals hosted', 'Weekly attendance from 12 to 70'],
   },
   {
     id: 'eco',
     org: 'Environmental Conservation Organization (ECO)',
-    role: 'President',
-    period: 'May 2025 — May 2026',
-    note: 'Lead student sustainability initiatives with Keep Tampa Bay Beautiful.',
-    detail:
-      'Organize cleanups, e-waste drives, and campus outreach for a student-led environmental club.',
-    highlights: ['Keep Tampa Bay Beautiful partnership', 'Campus sustainability leadership'],
+    role: 'Event Coordinator, then President',
+    period: '2024 to 2026',
+    note: 'A 120-member environmental club working with Keep Tampa Bay Beautiful.',
+    detail: 'I led cleanups and sustainability programs across campus.',
+    highlights: ['120-member club', 'Partnered with Keep Tampa Bay Beautiful'],
   },
   {
     id: 'common-ground',
     org: 'Common Ground Foundation',
-    role: 'Student / State Ambassador',
-    period: 'Jan 2026 — Aug 2026',
-    note: 'Promote educational equity for immigrant and multilingual students.',
-    detail:
-      'Connect ESL and immigrant learners with tutoring and mentorship through a national education-equity nonprofit.',
-    highlights: ['ESL / immigrant student support'],
+    role: 'State Ambassador for Florida',
+    period: 'Jan 2026 to Aug 2026',
+    note: 'Educational equity for immigrant and multilingual students.',
+    detail: 'I connected English-language learners with tutoring and mentorship.',
+    highlights: ['Recruited 50+ ESL tutors'],
   },
   {
-    id: 'uoty',
-    org: 'UOTY',
-    role: 'Founding Member & Head of PR',
-    period: 'Jul 2020 — Present',
-    note: 'Co-founded the PR committee; digital media, speakers, and youth community presence.',
-    detail:
-      'Long-running faith-based youth organization role spanning communications, speaker coordination, and digital media.',
-    highlights: ['Co-founded PR committee', 'Multi-year communications lead'],
+    id: 'soccer',
+    org: 'Middleton Varsity and Florida Premier SC',
+    role: 'Varsity Starter and Club Captain',
+    period: 'Oct 2023 to present',
+    note: 'Year-round soccer for school and club.',
+    detail: 'At Middleton I started in two district semifinals and the school’s first District Final. I captained my club team for 2025 to 2026.',
+    highlights: ['Middleton’s first District Final'],
   },
 ]
 
 export const education = [
-  {
-    org: 'University of South Florida',
-    detail: 'Dual enrollment · ~4.0 GPA',
-    period: 'Ongoing',
-  },
-  {
-    org: 'Hillsborough College',
-    detail: 'Dual enrollment',
-    period: 'Ongoing',
-  },
-  {
-    org: 'University of Florida',
-    detail: 'Dual enrollment',
-    period: 'Ongoing',
-  },
-  {
-    org: 'Middleton High School',
-    detail: 'CSIT Magnet · Class of 2027',
-    period: 'Aug 2023 — May 2027',
-  },
-]
-
-export const aboutFacts = [
-  {
-    id: 'based',
-    label: 'Based in',
-    value: 'Tampa, Florida',
-    detail:
-      'Tampa-based student working across USF labs, remote research collaborations, and local hospital volunteering.',
-  },
-  {
-    id: 'studying',
-    label: 'Studying',
-    value: 'Dual enrollment — USF, HCC & UF',
-    detail:
-      'Roughly 85 dual-enrollment credit hours across programming, aging sciences, healthcare-adjacent coursework, and general education — plus a CSIT Magnet high-school track.',
-  },
-  {
-    id: 'graduating',
-    label: 'Graduating',
-    value: 'High school, 2027',
-    detail:
-      'Senior at Middleton High School (CSIT Magnet), Class of 2027, with AP Scholar with Honor recognition.',
-  },
+  { org: 'Middleton High School', detail: 'Cyber Security (CSIT) Magnet. 13 AP courses, AP Scholar with Honor.', period: 'Aug 2023 to May 2027' },
+  { org: 'University of South Florida, University of Florida, and Hillsborough College', detail: 'Dual enrollment. 24 college courses and 85+ credits expected by graduation, including upper-level USF courses.', period: 'May 2023 to May 2027' },
 ]
 
 export const skills = {
-  Languages: ['Python', 'Rust', 'R', 'Swift / SwiftUI', 'JavaScript', 'TypeScript', 'Java', 'HTML', 'CSS'],
-  'Research & data': [
-    'Computational biology',
-    'Protein language models (ESM2)',
-    'Bibliometric research',
-    'Systematic review',
-    'NLP',
-    'PyTorch',
-    'Data analysis',
-  ],
-  'Wet lab': ['Protein expression', 'Purification (ITC)', 'Gel electrophoresis', 'Biosafety'],
-  Tools: ['Git / GitHub', 'WebAssembly', 'SpacetimeDB', 'Docker', 'FastAPI', 'MediaPipe', 'Supabase', 'Networking fundamentals'],
-  Spoken: ['English (native)', 'Amharic (fluent)'],
+  Languages: ['Python', 'Java', 'Swift / SwiftUI', 'JavaScript', 'TypeScript', 'Rust', 'R'],
+  'Research and data': ['ESM-2 protein language models', 'EEG signal processing', 'NLP', 'PyTorch', 'Bibliometrics', 'Scoping reviews'],
+  'Wet lab': ['Protein expression', 'Purification (ITC)', 'Western blot preparation', 'Biosafety'],
+  Tools: ['React', 'FastAPI', 'Supabase', 'Git / GitHub', 'Docker', 'SpacetimeDB'],
+  Spoken: ['English', 'Amharic'],
 }
 
 export const awards = [
-  'Amgen Regional STEM Entrepreneurship Camp — 1st Place & Best Presenter, Health & Wellness (2026)',
-  'TYE Tampa Bay Finalist — Posture+ (2026)',
-  'State Finalist (7th) — TSA Biotechnology Design, Florida State Leadership Conference (2026)',
-  'HOSA CPR/First Aid — 1st Place, regional (qualified for FL State)',
-  'FBLA Parliamentary Procedures — 2nd Place; UX Design — 4th Place; State Conference qualifier (3×)',
-  'AP Scholar with Honor — College Board (2025)',
-  'Varsity Soccer Letter · Honor Roll',
-  '400+ documented community-service hours',
+  'Amgen STEM Entrepreneurship Camp: 1st Place and Best Presenter, Health and Wellness (2026)',
+  'TYE Tampa Bay: Finalist, Posture+ (2026)',
+  'TSA Biotechnology Design: 7th Place, Florida (2026)',
+  'HOSA Regional CPR / First Aid: 1st Place, state qualifier',
+  'FBLA: 2nd Place Parliamentary Procedures, 4th Place UX Design',
+  'AP Scholar with Honor',
+  'College Board National Recognition Program',
+  'National Honor Society and Science National Honor Society',
+  '600+ community service hours',
 ]
 
 export const certifications = [
-  'NASA Open Science Essentials — NASA',
-  'USF Biosafety Principles & Practices',
-  'USF Lab Safety Training',
-  'USF Biomedical Waste Training',
-  'Python Coding Specialist — Knowledge Pillars',
-  'Java Coding Specialist — Knowledge Pillars',
+  'NASA Open Science Essentials',
+  'USF Biosafety, Lab Safety, Laser Safety, and Biomedical Waste',
+  'Knowledge Pillars Python and Java Coding Specialist',
   'CompTIA IT Fundamentals (ITF+)',
-  'IT Specialist — Networking',
-  'IT Specialist — Device Configuration & Management',
+  'ITS Networking; ITS Device Configuration and Management',
   'PMI Project Management Ready',
-  'Adult First Aid / CPR / AED — American Red Cross',
+  'American Red Cross CPR / AED',
 ]
 
 export const statusLabels: Record<string, string> = {
@@ -665,7 +557,6 @@ export const statusLabels: Record<string, string> = {
   ongoing: 'Ongoing',
   shipped: 'Shipped',
   prototype: 'Prototype',
-  concept: 'Concept',
   completed: 'Completed',
-  published: 'Published',
+  published: 'Preprint',
 }

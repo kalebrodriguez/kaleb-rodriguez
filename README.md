@@ -1,34 +1,29 @@
 # Kaleb Rodriguez — Personal Website
 
-A personal portfolio for Kaleb Rodriguez, a Tampa-based high-school student
-researcher working on neurodegeneration, bioinformatics, and assistive
-software. The site presents his research, projects, experience, and leadership
-in a single, fast, accessible page.
+A personal portfolio for Kaleb Rodriguez that runs as a working retro desktop in
+the browser, with a plain one-page version for anyone in a hurry.
 
 **Live:** https://kaleb-rodriguez.tech/
 
-## Design
+## Two looks, one desktop
 
-Apple-style restraint. A dark, cinematic hero where a single neuron turns and
-fires an action potential as you scroll, followed by light, readable chapters:
-a highlights grid, the Penn research feature, a project carousel, experience,
-skills, and latest news. Type is Inter (optical sizing) with a Caveat
-signature; color comes from one blue-violet-pink-amber gradient used sparingly.
-Motion respects `prefers-reduced-motion`.
+The same windows, files, and apps can wear either look. Visitors switch in the
+Style manager; `?look=unix` and `?look=xp` link to one directly.
+
+- **Unix** (default): early-90s workstation, with a menu bar, front panel, and
+  four workspaces.
+- **XP**: 2001-style taskbar, start menu, and task panes.
+
+`#plain` shows everything on one page. `#resume` shows the printable resume.
+
+Changes a visitor makes (files, icon positions, colors) stay in their own
+browser's `localStorage`.
 
 ## Tech stack
 
-| Concern      | Choice                                   |
-| ------------ | ---------------------------------------- |
-| Build        | [Vite](https://vite.dev)                 |
-| UI           | React 19 + TypeScript                    |
-| Styling      | Tailwind CSS v4 (`@tailwindcss/vite`)    |
-| Motion       | Framer Motion (scroll-driven hero + reveals) |
-| Fonts        | Inter, Caveat (self-hosted via `@fontsource`, no external requests) |
-| Hosting      | GitHub Pages via GitHub Actions          |
-
-Chosen over a heavier framework because the site is fully static, needs no
-server, loads fast, and is trivial to maintain.
+Vite, React 19, TypeScript, and plain CSS. No UI library. The icons and wallpapers
+are original SVG and CSS. The terminal font, VT323, is self-hosted. Hosted
+on GitHub Pages through GitHub Actions.
 
 ## Local development
 
@@ -41,6 +36,7 @@ npm run dev        # start the dev server (http://localhost:5173)
 
 ```bash
 npm run lint       # oxlint
+npm test           # file system, shell, and game logic
 npx tsc -b         # type check
 npm run build      # production build -> dist/
 npm run preview    # serve the production build locally
@@ -56,15 +52,12 @@ the custom domain `kaleb-rodriguez.tech` (set by `public/CNAME`), so the Vite
 ## Project structure
 
 ```
-├── index.html                # metadata, Open Graph, JSON-LD
-├── vite.config.ts            # base path + plugins
-├── public/                   # favicon.svg, og.png, 404.html, .nojekyll
-└── src/
-    ├── main.tsx
-    ├── index.css             # theme tokens + fonts
-    ├── App.tsx               # all page sections
-    ├── Neuron.tsx            # the hero neuron (SVG)
-    └── data/content.ts       # ALL site content lives here
+src/
+├── data/content.ts    # ALL site content
+├── os/                # desktop: windows, files, shell, menus, icons
+├── apps/              # browser, files, terminal, editor, paint, mines, mail, style, resume
+├── styles/            # base.css (shared), unix.css, xp.css
+└── PlainView.tsx      # the one-page version
 ```
 
 ## Updating content
@@ -78,14 +71,21 @@ Append an entry to the `projects` array in `src/data/content.ts`:
 
 ```ts
 {
+  id: 'project-name',        // becomes the file name and page address
   name: 'Project Name',
   status: 'active',          // active | ongoing | shipped | prototype | concept
   kind: 'Short descriptor',
   summary: 'One or two sentences on what it does and who it is for.',
+  detail: 'The longer story.',
+  highlights: ['A result worth listing'],
   stack: ['Tech', 'Tags'],
   link: 'https://github.com/kalebrodriguez/repo',
+  links: [{ label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/repo' }],
 }
 ```
+
+After changing content, open `#resume` and print it to
+`public/Kaleb_Rodriguez_Resume.pdf` so the download matches.
 
 ### Public assets
 
