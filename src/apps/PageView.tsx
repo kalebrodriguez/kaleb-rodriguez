@@ -15,7 +15,7 @@ export function PageView({ page, go, level = 1 }: { page: Page; go?: (path: stri
       <H>{page.title}</H>
       {page.meta && <p className="meta">{page.meta}</p>}
       {page.paras.map((p) => <p key={p}>{p}</p>)}
-      {page.image && !page.image.portrait && <img className="figure" src={page.image.src} alt={page.image.alt} />}
+      {page.image && !page.image.portrait && <img className="figure" loading="lazy" src={page.image.src} alt={page.image.alt} />}
       {!!page.bullets?.length && <ul>{page.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
       {!!page.links?.length && <p className="links">{page.links.map((l) => <a key={l.href} href={l.href} target="_blank" rel="noreferrer">{l.label}</a>)}</p>}
       {page.index && (

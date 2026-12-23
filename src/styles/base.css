@@ -65,7 +65,7 @@ button { cursor: default; }
 .page ul { margin: 0 0 16px; padding-left: 22px; } .page li { margin-bottom: 4px; }
 .page dl { margin: 0; } .page dl > div { margin-bottom: 14px; } .page dt { font-weight: bold; } .page dd { margin: 2px 0 0; }
 .page .portrait { float: right; margin: 0 0 14px 20px; }
-.page .figure { display: block; width: 100%; height: auto; margin: 4px 0 18px; }
+.page .figure { display: block; width: 100%; background: #fff; border: 1px solid #8a8f98; height: auto; margin: 4px 0 18px; }
 .page .links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .page section { clear: both; }
 

@@ -15,6 +15,7 @@ export type Project = {
   stack: string[]
   link: string
   links: DetailLink[]
+  image?: { src: string; alt: string }
   featured?: boolean
 }
 
@@ -96,14 +97,16 @@ export const focusAreas = [
 export const projects: Project[] = [
   {
     id: 'one-market',
+    image: { src: `${import.meta.env.BASE_URL}projects/one-market.webp`, alt: 'One Market home page over a candlestick chart' },
     name: 'One Market',
     status: 'shipped',
     kind: 'Real-time market simulation · MHacks 2026',
     summary:
       'A shared synthetic market where up to a million persistent autonomous trading actors and human players trade in one world, built at MHacks 2026.',
     detail:
-      'Co-built a transactional Rust/WebAssembly backend on SpacetimeDB Maincloud with indexed actor scheduling, deterministic O(K log K) uniform-price batch auctions, and atomic settlement. In a 180-second local benchmark it sustained 1 million persistent actors, committing 45 million state updates (250,000 updates/sec) with zero skipped simulation ticks. A lossless compact encoding with full-width fallback cut the serialized actor payload 44% (132 → 74 bytes) and mean transaction time 11% in paired local benchmarks.',
+      'I built the web app: the live market view, charts, and ranked agents. My teammate built the Rust/WebAssembly backend on SpacetimeDB, with indexed actor scheduling, deterministic O(K log K) uniform-price batch auctions, and atomic settlement. In a 180-second local benchmark it sustained 1 million persistent actors, committing 45 million state updates (250,000 updates/sec) with zero skipped simulation ticks. A lossless compact encoding with full-width fallback cut the serialized actor payload 44% (132 → 74 bytes) and mean transaction time 11% in paired local benchmarks.',
     highlights: [
+      'My part: the React web app and the pitch',
       '1M persistent trading actors · 45M state updates in 180 s',
       '250,000 updates/sec with zero skipped ticks',
       'Deterministic O(K log K) batch auctions with atomic settlement',
@@ -112,12 +115,13 @@ export const projects: Project[] = [
     stack: ['Rust', 'WebAssembly', 'SpacetimeDB', 'Docker', 'React'],
     link: 'https://one-market.tech',
     links: [
-      { label: 'Open live demo', href: 'https://one-market.tech' },
+      { label: 'Open the static demo', href: 'https://one-market.tech' },
       { label: 'GitHub repository', href: 'https://github.com/nkuhanas/one-market' },
     ],
   },
   {
     id: 'clearcredit',
+    image: { src: `${import.meta.env.BASE_URL}projects/clearcredit.webp`, alt: 'ClearCredit home page: Know exactly where you stand' },
     name: 'ClearCredit',
     status: 'active',
     kind: 'Founder · Florida dual enrollment',
@@ -139,6 +143,7 @@ export const projects: Project[] = [
   },
   {
     id: 'digitaltwin',
+    image: { src: `${import.meta.env.BASE_URL}projects/digitaltwin.webp`, alt: 'DigitalTwin patient view with a large reminder to brush your teeth' },
     name: 'DigitalTwin',
     status: 'active',
     kind: 'Product · pitch-competition winner',
@@ -155,6 +160,7 @@ export const projects: Project[] = [
     stack: ['TypeScript', 'RAG', 'Cloudflare Pages'],
     link: 'https://github.com/kalebrodriguez/digital-twin-1',
     links: [
+      { label: 'Open live demo', href: 'https://kalebrodriguez.github.io/digital-twin-1/' },
       { label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/digital-twin-1' },
     ],
   },
@@ -179,6 +185,7 @@ export const projects: Project[] = [
   },
   {
     id: 'posture',
+    image: { src: `${import.meta.env.BASE_URL}projects/posture.webp`, alt: 'Posture+ home page with a figure marked with posture points' },
     name: 'Posture+',
     status: 'shipped',
     kind: 'AI coaching · TYE Tampa Bay Finalist',
@@ -195,11 +202,13 @@ export const projects: Project[] = [
     stack: ['Computer vision', 'MediaPipe', 'Web'],
     link: 'https://github.com/kalebrodriguez/postureplus',
     links: [
+      { label: 'Open live app', href: 'https://kalebrodriguez.github.io/postureplus/' },
       { label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/postureplus' },
     ],
   },
   {
     id: 'cramb',
+    image: { src: `${import.meta.env.BASE_URL}projects/cramb.webp`, alt: 'Cramb home page beside a sample flashcard' },
     name: 'Cramb',
     status: 'active',
     kind: 'Open-source extension',
@@ -221,6 +230,23 @@ export const projects: Project[] = [
         label: 'GitHub',
         href: 'https://github.com/kalebrodriguez/cramb-extension',
       },
+    ],
+  },
+  {
+    id: 'uoty-website',
+    name: 'UOTY Florida website',
+    status: 'shipped',
+    kind: 'Community website',
+    summary:
+      'A home on the web for United Orthodox Tewahedo Youth Florida, the youth community I co-founded.',
+    detail:
+      'The site tells the group’s story and helps families find weekly gatherings, teaching materials, and ways to get involved.',
+    highlights: ['Gatherings, photos, and teaching resources in one place', 'Sign-up and contact links for new members'],
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    link: 'https://uoty-florida.vercel.app',
+    links: [
+      { label: 'Visit the website', href: 'https://uoty-florida.vercel.app' },
+      { label: 'GitHub repository', href: 'https://github.com/kalebrodriguez/UOTY-FLORIDA' },
     ],
   },
   {
@@ -250,6 +276,7 @@ export const projects: Project[] = [
 export const research: ResearchItem[] = [
   {
     id: 'neuropd',
+    image: { src: `${import.meta.env.BASE_URL}projects/neuropd-figure.svg`, alt: 'NeuroPD Figure 1. The recording site is identified with an AUC above 0.9 in all three external cohorts, while telling Parkinson’s from controls ranges from about 0.53 to 0.86' },
     title: 'NeuroPD: do Parkinson’s EEG biomarkers generalize across datasets?',
     status: 'ongoing',
     meta: 'Lead researcher · Open source',
@@ -292,14 +319,15 @@ export const research: ResearchItem[] = [
       'Research Square preprint with DOI',
       'Posters at IEEE MIT URTC, NRC at Penn, and SDSU SCCURS (2026)',
       'Focus: PINK1/Parkin mitophagy in Parkinson’s',
-      'Collaborative ThinkNeuro authorship',
+      'By Clare Kingsley, Nicole Ahad, Kaleb Rodriguez, and Alexa Q. Xiang',
     ],
     links: [
       {
         label: 'Read the preprint',
         href: 'https://doi.org/10.21203/rs.3.rs-10308858/v1',
       },
-      { label: 'Penn NRC conference', href: 'https://upennnrc.org/' },
+      { label: 'NRC at Penn', href: 'https://upennnrc.org/' },
+      { label: 'MIT URTC', href: 'https://urtc.mit.edu' },
     ],
   },
   {
@@ -430,6 +458,7 @@ export const experience: ExperienceItem[] = [
     note: 'Promoted twice in nine months, from Spring Intern to Associate. On hiatus until January 2027.',
     detail: 'I led 15+ student researchers through a bibliometric study of Creutzfeldt-Jakob disease and rapidly progressive dementia, and mentored groups whose abstracts were accepted at MIT IEEE URTC and the National Research Conference at Penn. I also built the MedAlert iOS app here.',
     highlights: ['Led 15+ student researchers', 'Co-led a content program whose first cohort passed 200K views', 'Built MedAlert as a software engineering intern'],
+    links: [{ label: 'ThinkNeuro', href: 'https://www.thinkneuro.org' }, { label: 'MedAlert code', href: 'https://github.com/kalebrodriguez/medalertios' }],
   },
   {
     id: 'mit-csail',
@@ -439,6 +468,7 @@ export const experience: ExperienceItem[] = [
     note: 'Embeddings team for Mantis, a platform for exploring large scientific datasets.',
     detail: 'I mapped biomedical datasets, including ESM-2 embeddings and NASA GeneLab expression data, onto the platform and developed a project on voice signatures in Alzheimer’s and Parkinson’s under Prof. Manolis Kellis.',
     highlights: ['10+ merged pull requests', 'Mapped protein and gene-expression datasets'],
+    links: [{ label: 'About Mantis', href: 'https://mantis.csail.mit.edu/about/' }],
   },
   {
     id: 'koria-lab',
@@ -457,6 +487,7 @@ export const experience: ExperienceItem[] = [
     note: 'Bioinformatics and space biology program.',
     detail: 'I analyzed omics datasets from spaceflight experiments.',
     highlights: ['Spaceflight omics analysis', 'Competitive selection'],
+    links: [{ label: 'NASA space biology data', href: 'https://science.nasa.gov/biological-physical/data/' }],
   },
   {
     id: 'adventhealth',
@@ -476,8 +507,9 @@ export const leadership: ExperienceItem[] = [
     role: 'Founder and Lead',
     period: 'Dec 2025 to present',
     note: 'A chapter fighting food insecurity and homelessness, inspired by poverty I saw in Ethiopia.',
-    detail: 'I lead a weekly shelter breakfast where our team serves about 150 meals, roughly 8,000 over the past year.',
+    detail: 'I lead a weekly shelter breakfast where our team serves about 150 meals, roughly 8,000 over the past year. We are part of Back on Track America, a student-run nonprofit that reports 16 chapters in 7 states and works with partners like Metropolitan Ministries and Feeding Tampa Bay.',
     highlights: ['About 150 meals served each week', 'School food drive collected 120+ lbs'],
+    links: [{ label: 'Back on Track America', href: 'https://backontrackus.org' }, { label: 'Volunteer with a chapter', href: 'https://backontrackus.org/volunteer/' }, { label: 'Metropolitan Ministries', href: 'https://www.metromin.org' }],
   },
   {
     id: 'uoty',
@@ -487,6 +519,7 @@ export const leadership: ExperienceItem[] = [
     note: 'Co-founded the Florida branch in 2020, after our church closed during the pandemic.',
     detail: 'Weekly attendance grew from 12 to an average of 70 through flyers, short-form video, and guest speakers.',
     highlights: ['200+ conferences and 25+ festivals hosted', 'Weekly attendance from 12 to 70'],
+    links: [{ label: 'UOTY Florida website', href: 'https://uoty-florida.vercel.app' }],
   },
   {
     id: 'eco',
@@ -496,6 +529,7 @@ export const leadership: ExperienceItem[] = [
     note: 'A 120-member environmental club working with Keep Tampa Bay Beautiful.',
     detail: 'I led cleanups and sustainability programs across campus.',
     highlights: ['120-member club', 'Partnered with Keep Tampa Bay Beautiful'],
+    links: [{ label: 'Keep Tampa Bay Beautiful', href: 'https://www.keeptampabaybeautiful.org' }],
   },
   {
     id: 'common-ground',

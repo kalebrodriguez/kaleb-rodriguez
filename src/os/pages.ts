@@ -34,6 +34,7 @@ const projectPages: Page[] = projects.map((p) => ({
   meta: `${commas(p.kind)}. ${statusLabels[p.status] ?? p.status}.`,
   paras: [p.summary, p.detail],
   bullets: p.highlights,
+  image: p.image,
   groups: [{ title: 'Built with', items: p.stack }],
   links: p.links,
 }))

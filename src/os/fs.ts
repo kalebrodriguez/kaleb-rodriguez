@@ -64,7 +64,7 @@ const pretty: Record<string, string> = {
   'experience/tropics-lab': 'USF TROPICS Lab', 'experience/oakland': 'Oakland NLP Lab', 'experience/cheng-lab': 'USF Cheng Lab',
   'experience/thinkneuro': 'ThinkNeuro', 'experience/mit-csail': 'MIT CSAIL', 'experience/koria-lab': 'USF Koria Lab',
   'experience/nasa-genelab': 'NASA GeneLab', 'experience/adventhealth': 'AdventHealth', 'leadership/back-on-track': 'Back on Track',
-  'leadership/uoty': 'UOTY Florida', 'leadership/eco': 'ECO Club', 'leadership/common-ground': 'Common Ground', 'leadership/soccer': 'Soccer',
+  'projects/uoty-website': 'UOTY website', 'leadership/uoty': 'UOTY Florida', 'leadership/eco': 'ECO Club', 'leadership/common-ground': 'Common Ground', 'leadership/soccer': 'Soccer',
 }
 for (const n of list) if (pretty[n.id]) n.label = pretty[n.id]
 
