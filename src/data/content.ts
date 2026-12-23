@@ -286,7 +286,7 @@ export const research: ResearchItem[] = [
     plain:
       'An open-source pipeline testing whether interpretable EEG markers of Parkinson’s disease hold up across 4 independent cohorts and 329 participants.',
     detail:
-      'The strongest signal turned out to be where a recording was made, not whether the person had Parkinson’s: the same features identify the recording site with an AUC of 0.92 to 0.95. The disease signal did transfer to the largest held-out cohort (AUC 0.73), but not to a smaller one. It is a research tool, not a medical device.',
+      'I wanted to know if Parkinson’s shows up the same way in brain recordings made in different places. The strongest signal turned out to be where a recording was made, not who had Parkinson’s: the same features identify the recording site with an AUC of 0.92 to 0.95. The disease signal did transfer to the largest held-out cohort (AUC 0.73), but not to a smaller one. It is a research tool, not a medical device.',
     highlights: [
       '4 cohorts, 329 participants',
       '9 pre-registered tests with frozen external validation',
