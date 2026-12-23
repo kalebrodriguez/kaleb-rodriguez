@@ -121,7 +121,7 @@ function init(): State {
     if (vw >= 1180) {
       s = reducer(s, { t: 'open', app: 'terminal' })
       const h = 300
-      s = reducer(s, { t: 'win', id: 1, patch: { x: Math.min(left + 540, vw - 640 - (prefs.look === 'unix' ? 110 : 16)), y: vh - h - 14, h, w: 600 } })
+      s = reducer(s, { t: 'win', id: 1, patch: { x: Math.min(left + 540, vw - 710), y: vh - h - 14, h, w: 600 } })
     }
     s = reducer(s, { t: 'open', app: 'browser', arg: 'home' })
     const id = s.next - 1
