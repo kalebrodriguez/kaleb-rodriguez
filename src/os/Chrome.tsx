@@ -22,8 +22,8 @@ export function MenuBar() {
   const node = (label: string, id: string): MenuItem => ({ label, run: () => openNode(id) })
   const page = (label: string, arg: string): MenuItem => ({ label, run: () => go({ t: 'open', app: 'browser', arg }) })
   const menus: [string, () => MenuItem[]][] = [
-    ['Kaleb', () => [page('About me', 'home'), page('What’s new', 'news'), app('Resume', 'resume'), app('Contact', 'mail'), { label: '', line: true }, { label: 'Switch to XP look', run: () => go({ t: 'look', look: 'xp' }) }, { label: 'Restart', run: () => go({ t: 'restart' }) }]],
-    ['Work', () => [page('Research', 'research'), page('Projects', 'projects'), page('Experience', 'experience'), page('Leadership', 'leadership'), page('Awards', 'awards'), page('Skills', 'skills')]],
+    ['Kaleb', () => [page('About me', 'home'), page('What’s new', 'news'), app('Resume', 'resume'), app('Contact', 'mail'), app('Guestbook', 'guestbook'), { label: '', line: true }, { label: 'Switch to XP look', run: () => go({ t: 'look', look: 'xp' }) }, { label: 'Restart', run: () => go({ t: 'restart' }) }]],
+    ['Work', () => [page('Research', 'research'), app('Posters', 'posters'), page('Projects', 'projects'), page('Experience', 'experience'), page('Leadership', 'leadership'), page('Awards', 'awards'), page('Skills', 'skills')]],
     ['Apps', () => [app('Terminal', 'terminal'), app('Text editor', 'editor'), app('Paint', 'paint'), app('Mines', 'mines'), app('Style manager', 'style'), node('Files', HOME)]],
     ['Windows', () => s.wins.length ? [...s.wins.map((w) => ({ label: titleOf(w, s.nodes, s.prefs.look), checked: w.id === activeId(s), run: () => go({ t: 'focus', id: w.id }) })), { label: '', line: true }, { label: 'Minimize all', run: () => go({ t: 'hideAll' }) }] : [{ label: 'No open windows', disabled: true }]],
   ]
@@ -120,6 +120,8 @@ export function Taskbar() {
               {app('mail', 'Contact', 'Send me an email')}
               <hr />
               {app('resume', 'Resume')}
+              {app('posters', 'Posters')}
+              {app('guestbook', 'Guestbook')}
               {app('terminal', 'Terminal')}
               {app('editor', 'Text editor')}
               {app('paint', 'Paint')}

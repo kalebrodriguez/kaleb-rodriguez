@@ -15,8 +15,8 @@
 
 [data-look=unix] :is(.win, .panel, .menubar, .menu, .slot, .btn, .title, .tb, .cell, .iconified button, .workspaces button) { border: 2px solid; border-color: var(--hi) var(--lo) var(--lo) var(--hi); background: var(--panel); border-radius: 0; }
 [data-look=unix] :is(.btn, .slot, .tb, .workspaces button):active, [data-look=unix] .btn[aria-pressed=true], [data-look=unix] .workspaces button[aria-pressed=true] { border-color: var(--lo) var(--hi) var(--hi) var(--lo); background: var(--sunk); }
-[data-look=unix] :is(.view, .grid, .path, .address input, textarea, .mail input, .term, .iconwell) { border: 2px solid; border-color: var(--lo) var(--hi) var(--hi) var(--lo); border-radius: 0; }
-[data-look=unix] :is(.address input, .mail input, textarea) { background: var(--paper); }
+[data-look=unix] :is(.view, .grid, .path, .address input, textarea, :is(.mail, .guestbook) input, .term, .iconwell) { border: 2px solid; border-color: var(--lo) var(--hi) var(--hi) var(--lo); border-radius: 0; }
+[data-look=unix] :is(.address input, .mail input, .guestbook input, textarea) { background: var(--paper); }
 [data-look=unix] .path { background: var(--sunk); }
 
 [data-look=unix] .win { padding: 5px; box-shadow: 0 0 0 1px #10141c; }

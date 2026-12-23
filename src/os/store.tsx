@@ -36,7 +36,7 @@ export type Action =
 
 const SIZE: Record<AppId, [number, number]> = {
   browser: [680, 540], files: [560, 380], terminal: [620, 360], editor: [460, 360], paint: [560, 470],
-  mines: [268, 372], mail: [440, 400], style: [440, 500], resume: [720, 600],
+  mines: [268, 372], mail: [440, 400], style: [440, 500], resume: [720, 600], posters: [860, 640], guestbook: [440, 460],
 }
 
 export const isPhone = () => window.innerWidth < 720
@@ -159,7 +159,7 @@ export function OsProvider({ children }: { children: ReactNode }) {
 
 const NAMES: Record<AppId, string> = {
   browser: 'Neuroscape', files: 'Files', terminal: 'Terminal', editor: 'Text editor', paint: 'Paint',
-  mines: 'Mines', mail: 'Contact Kaleb', style: 'Style manager', resume: 'Resume',
+  mines: 'Mines', mail: 'Contact Kaleb', style: 'Style manager', resume: 'Resume', posters: 'Posters', guestbook: 'Guestbook',
 }
 export const trashName = (look: Look) => (look === 'xp' ? 'Recycle Bin' : 'Trash')
 

@@ -41,7 +41,7 @@ export function Browser({ win }: { win: Win }) {
         {SHORTCUTS.map(([p, l]) => <button key={p} aria-current={path === p || path.startsWith(`${p}/`) ? 'page' : undefined} onClick={() => visit(p)}>{l}</button>)}
       </nav>
       <div className="view" ref={view} tabIndex={0} role="region" aria-label="Page">
-        {page ? <PageView page={page} go={visit} /> : (
+        {page ? <PageView page={page} go={visit} openPoster={(id) => go({ t: 'open', app: 'posters', arg: id })} /> : (
           <article className="page"><h1>Page not found</h1><p>There is nothing at “{path}”. Try <a href="#home" onClick={(e) => { e.preventDefault(); visit('home') }}>the start page</a>.</p></article>
         )}
       </div>

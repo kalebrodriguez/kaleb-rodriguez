@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { applyOverlay, baseNodes, children, create, diff, emptyTrash, HOME, move, rename, resolve, restore, TRASH } from './fs'
 import { blank, deal, dig, isLost, isWon, MINES } from './mines'
+import { posters } from '../data/content'
 import { getPage, pages } from './pages'
 import { complete, run } from './shell'
 
@@ -8,10 +9,18 @@ let n = 0
 const sh = (line: string, nodes = baseNodes, cwd = HOME) => run(line, { nodes, cwd, history: [], look: 'unix', newId: () => `t${n++}` })
 const roundTrip = (nodes: typeof baseNodes) => applyOverlay(JSON.parse(JSON.stringify(diff(nodes))))
 
+const publicFiles = Object.keys(import.meta.glob('/public/**/*.{webp,pdf}'))
+
 describe('file system', () => {
   it('every page file and internal link points at a real page', () => {
     for (const f of Object.values(baseNodes)) if (f.page) expect(getPage(f.page), f.id).toBeDefined()
     for (const p of pages) for (const e of p.index?.entries ?? []) if (e.path) expect(getPage(e.path), e.path).toBeDefined()
+  })
+  it('every poster belongs to a research page and has its files', () => {
+    for (const p of posters) {
+      expect(getPage(`research/${p.id}`)?.poster).toBe(p)
+      for (const f of [p.src, p.pdf]) expect(publicFiles).toContain(`/public${f}`)
+    }
   })
   it('trashes and restores to the original folder', () => {
     const t = move(baseNodes, 'projects/kora', TRASH)

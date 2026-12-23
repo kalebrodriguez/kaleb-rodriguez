@@ -1,7 +1,7 @@
 import { experience, leadership, projects, research } from '../data/content'
 
 export type AppId =
-  | 'browser' | 'files' | 'terminal' | 'editor' | 'paint' | 'mines' | 'mail' | 'style' | 'resume'
+  | 'browser' | 'files' | 'terminal' | 'editor' | 'paint' | 'mines' | 'mail' | 'style' | 'resume' | 'posters' | 'guestbook'
 
 export type FsNode = {
   id: string
@@ -44,6 +44,8 @@ list.push(
   { id: 'awards', name: 'awards.html', label: 'Awards', parent: HOME, kind: 'page', page: 'awards' },
   { id: 'skills', name: 'skills.html', label: 'Skills', parent: HOME, kind: 'page', page: 'skills' },
   { id: 'resume', name: 'resume.pdf', label: 'Resume', parent: HOME, kind: 'app', app: 'resume' },
+  { id: 'posters', name: 'posters', label: 'Posters', parent: HOME, kind: 'app', app: 'posters' },
+  { id: 'guestbook', name: 'guestbook', label: 'Guestbook', parent: HOME, kind: 'app', app: 'guestbook' },
   { id: 'd-apps', name: 'Applications', parent: HOME, kind: 'dir' },
   { id: 'a-term', name: 'terminal', label: 'Terminal', parent: 'd-apps', kind: 'app', app: 'terminal' },
   { id: 'a-mail', name: 'mail', label: 'Contact', parent: 'd-apps', kind: 'app', app: 'mail' },

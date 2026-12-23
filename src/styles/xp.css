@@ -20,7 +20,7 @@
 [data-look=xp] .body { background: var(--face); } [data-look=xp] .win.max, [data-look=xp] .win.max .title { border-radius: 0; }
 
 [data-look=xp] .btn { border: 1px solid #1d3f73; border-radius: 3px; background: linear-gradient(#fff, #f1efe4 80%, #d9d3bf); } [data-look=xp] .btn:hover:not(:disabled) { box-shadow: inset 0 0 0 2px #f3b94b; } [data-look=xp] .btn:is(:active, [aria-pressed=true]) { background: linear-gradient(#d6d2c2, #eceada); }
-[data-look=xp] :is(.address input, .path, textarea, .mail input) { border: 1px solid #7f9db9; background: #fff; border-radius: 0; }
+[data-look=xp] :is(.address input, .path, textarea, :is(.mail, .guestbook) input) { border: 1px solid #7f9db9; background: #fff; border-radius: 0; }
 [data-look=xp] .toolbar { border-bottom: 1px solid #d0ccb8; background: linear-gradient(#faf9f3, #ebe7d5); }
 [data-look=xp] .editor textarea { margin: 0; border-width: 0; } [data-look=xp] .status { border-top: 1px solid #cbc7b3; }
 [data-look=xp] .nav-back, [data-look=xp] .nav-fwd { border: 0; background: none; padding-left: 28px; position: relative; } [data-look=xp] :is(.nav-back, .nav-fwd):hover:not(:disabled) { box-shadow: none; text-decoration: underline; }

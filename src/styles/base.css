@@ -85,6 +85,12 @@ button { cursor: default; }
 .mail input { padding: 4px 6px; min-width: 0; } .mail output { user-select: text; -webkit-user-select: text; }
 .mail .elsewhere { flex: none; margin: 0; padding: 8px; }
 
+.posters .view { background: #6c7078; cursor: grab; } .posters .view:active { cursor: grabbing; }
+.posters img { display: block; max-width: none; height: auto; user-select: none; -webkit-user-select: none; }
+.guestbook form { flex: none; padding-top: 6px; } .guestbook label { display: grid; grid-template-columns: 48px 1fr; align-items: center; padding: 0 8px 6px; }
+.guestbook :is(input, textarea) { padding: 4px 6px; min-width: 0; resize: none; font: 14px/1.4 var(--mono); }
+.guestbook blockquote { margin: 0; padding: 14px 18px; font: var(--prose); border-bottom: 1px solid #b9bdc7; } .guestbook blockquote p { margin: 0 0 4px; }
+
 .mines { align-items: center; padding: 8px; gap: 8px; overflow: auto; }
 .mines .score { display: flex; justify-content: space-between; align-items: center; width: 236px; flex: none; }
 .mines output { background: #160505; color: #ff5a4a; font: 24px/1 VT323, monospace; padding: 2px 6px; }

@@ -1,6 +1,6 @@
 import {
-  awards, certifications, education, experience, focusAreas, leadership, profile, projects,
-  research, skills, statusLabels, updates, type DetailLink, type ExperienceItem,
+  awards, certifications, education, experience, focusAreas, leadership, posters, profile, projects,
+  research, skills, statusLabels, updates, type DetailLink, type ExperienceItem, type Poster,
 } from '../data/content'
 
 /** One browsable document. The browser renders it as a page, the terminal as text. */
@@ -12,6 +12,8 @@ export type Page = {
   bullets?: string[]
   image?: { src: string; alt: string; portrait?: boolean }
   links?: DetailLink[]
+  /** The poster for this page, if there is one. */
+  poster?: Poster
   groups?: { title: string; items: string[] }[]
   index?: { title: string; entries: { path?: string; href?: string; title: string; blurb: string }[] }
 }
@@ -46,6 +48,7 @@ const researchPages: Page[] = research.map((r) => ({
   paras: [r.plain, r.detail],
   bullets: r.highlights,
   image: r.image,
+  poster: posters.find((p) => p.id === r.id),
   links: r.links,
 }))
 
@@ -126,6 +129,7 @@ export function pageText(p: Page): string {
   if (p.bullets?.length) out.push('', ...p.bullets.map((b) => `  * ${b}`))
   for (const g of p.groups ?? []) out.push('', g.title, ...g.items.map((i) => `  * ${i}`))
   if (p.index?.entries.length) out.push('', ...p.index.entries.map((e) => `  - ${e.title}: ${e.blurb}`))
+  if (p.poster) out.push('', `  Poster: https://kaleb-rodriguez.tech${p.poster.pdf}`)
   if (p.links?.length) out.push('', ...p.links.map((l) => `  ${l.label}: ${l.href}`))
   return out.join('\n')
 }

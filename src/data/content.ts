@@ -354,10 +354,6 @@ export const research: ResearchItem[] = [
         label: 'Figshare DOI',
         href: 'https://doi.org/10.6084/m9.figshare.33115934',
       },
-      {
-        label: 'Conference poster (PDF)',
-        href: `${import.meta.env.BASE_URL}operational-parallels-poster.pdf`,
-      },
     ],
   },
   {
@@ -414,6 +410,30 @@ export const research: ResearchItem[] = [
   },
 ]
 
+/** `id` matches the research item the poster belongs to. */
+export type Poster = { id: string; name: string; where: string; src: string; width: number; height: number; pdf: string; alt: string }
+
+export const posters: Poster[] = [
+  {
+    id: 'mitophagy', name: 'Mitophagy review', where: 'As presented at the National Research Conference at Penn, 2026',
+    src: `${import.meta.env.BASE_URL}posters/mitophagy.webp`, width: 2600, height: 1949, pdf: `${import.meta.env.BASE_URL}posters/mitophagy.pdf`,
+    alt: 'Research poster: Targeting PINK1/Parkin Mitophagy with Nanoparticles in Parkinson’s Disease. Of 91 records found, one study met all criteria.',
+  },
+  {
+    id: 'operational-parallels', name: 'Neurons and ML', where: 'Presented at the NYC Neuromodulation Conference, 2026',
+    src: `${import.meta.env.BASE_URL}posters/operational-parallels.webp`, width: 2200, height: 3113, pdf: `${import.meta.env.BASE_URL}operational-parallels-poster.pdf`,
+    alt: 'Research poster: From Neurotransmitters to Algorithms, comparing dopamine and acetylcholine mechanisms with biologically informed machine learning models.',
+  },
+  {
+    id: 'cjd-bibliometrics', name: 'CJD biomarkers', where: 'Presented at the ThinkNeuro Summer Research Symposium, 2026',
+    src: `${import.meta.env.BASE_URL}posters/cjd-bibliometrics.webp`, width: 2600, height: 1462, pdf: `${import.meta.env.BASE_URL}posters/cjd-bibliometrics.pdf`,
+    alt: 'Research poster: Tracking the Biomarker Landscape, a bibliometric study of Creutzfeldt-Jakob disease and rapidly progressive dementia.',
+  },
+]
+
+/** Approved guestbook notes, newest first, such as { name: 'Ada', date: 'Jan 2027', note: 'Hello!' }. */
+export const guestbook: { name: string; date: string; note: string }[] = []
+
 // Newest first. Dates only where they are publicly confirmed.
 export const updates: Update[] = [
   { id: 'sccurs', date: 'Nov 2026', source: 'SDSU SCCURS', title: 'Presented the PINK1/Parkin mitophagy poster at SCCURS', href: 'https://doi.org/10.21203/rs.3.rs-10308858/v1' },
@@ -468,7 +488,6 @@ export const experience: ExperienceItem[] = [
     note: 'Embeddings team for Mantis, a platform for exploring large scientific datasets.',
     detail: 'I mapped biomedical datasets, including ESM-2 embeddings and NASA GeneLab expression data, onto the platform and developed a project on voice signatures in Alzheimer’s and Parkinson’s under Prof. Manolis Kellis.',
     highlights: ['10+ merged pull requests', 'Mapped protein and gene-expression datasets'],
-    links: [{ label: 'About Mantis', href: 'https://mantis.csail.mit.edu/about/' }],
   },
   {
     id: 'koria-lab',
@@ -509,7 +528,7 @@ export const leadership: ExperienceItem[] = [
     note: 'A chapter fighting food insecurity and homelessness, inspired by poverty I saw in Ethiopia.',
     detail: 'I lead a weekly shelter breakfast where our team serves about 150 meals, roughly 8,000 over the past year. We are part of Back on Track America, a student-run nonprofit that reports 16 chapters in 7 states and works with partners like Metropolitan Ministries and Feeding Tampa Bay.',
     highlights: ['About 150 meals served each week', 'School food drive collected 120+ lbs'],
-    links: [{ label: 'Back on Track America', href: 'https://backontrackus.org' }, { label: 'Volunteer with a chapter', href: 'https://backontrackus.org/volunteer/' }, { label: 'Metropolitan Ministries', href: 'https://www.metromin.org' }],
+    links: [{ label: 'Back on Track America', href: 'https://backontrackus.org' }, { label: 'Our chapter on Instagram', href: 'https://www.instagram.com/backontrackmiddleton/' }, { label: 'Volunteer with a chapter', href: 'https://backontrackus.org/volunteer/' }, { label: 'Metropolitan Ministries', href: 'https://www.metromin.org' }],
   },
   {
     id: 'uoty',
@@ -529,7 +548,6 @@ export const leadership: ExperienceItem[] = [
     note: 'A 120-member environmental club working with Keep Tampa Bay Beautiful.',
     detail: 'I led cleanups and sustainability programs across campus.',
     highlights: ['120-member club', 'Partnered with Keep Tampa Bay Beautiful'],
-    links: [{ label: 'Keep Tampa Bay Beautiful', href: 'https://www.keeptampabaybeautiful.org' }],
   },
   {
     id: 'common-ground',
@@ -539,6 +557,7 @@ export const leadership: ExperienceItem[] = [
     note: 'Educational equity for immigrant and multilingual students.',
     detail: 'I connected English-language learners with tutoring and mentorship.',
     highlights: ['Recruited 50+ ESL tutors'],
+    links: [{ label: 'Common Ground Foundation', href: 'https://www.commonground808.com/' }],
   },
   {
     id: 'soccer',
