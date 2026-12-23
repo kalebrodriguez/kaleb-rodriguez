@@ -79,7 +79,7 @@ export const focusAreas = [
   {
     label: 'Computational biology',
     detail:
-      'Protein language models for peptide activity, EEG analysis, and NLP for harmful health claims.',
+      'Protein language models for peptide activity, EEG analysis, and a dataset of harmful mental health claims.',
   },
   {
     label: 'Wet lab',
@@ -397,15 +397,19 @@ export const research: ResearchItem[] = [
   },
   {
     id: 'health-misinfo',
-    title: 'Rating health claims by harm, not just accuracy',
+    title: 'Mental health misinformation and harm dataset',
     status: 'ongoing',
     meta: 'Natural language processing · Oakland University',
     org: 'Oakland University NLP Lab',
     plain:
-      'A benchmark that rates health claims by how much they could hurt a vulnerable reader, not only by whether they are true.',
+      'Fact-checkers can tell you whether a mental health claim is true, but not whether it could hurt someone who is struggling. I am helping build a dataset that looks at both.',
     detail:
-      'I proposed the direction and lead the work with a graduate mentor in Dr. Weicheng Ma’s lab. We screened roughly 150,000 English fact-checks down to 199 candidates for expert review.',
-    highlights: ['Proposed and leads the research direction', 'About 150,000 records screened to 199 candidates'],
+      'Using an AI-assisted pipeline in Python, I narrowed about 150,000 fact-checks from two large databases to 3,715 possible mental health claims, then combined the relevant ones with claims from other fact-checking sources. After screening, deduplication, and lab review, the final set has 199 claims. Next, psychology experts will rate each one for accuracy and potential harm.',
+    highlights: [
+      '199 claims on topics like depression, anxiety, ADHD, sleep, and substance use',
+      'About 150,000 fact-checks searched, plus other fact-checking sources',
+      'Python, NLP data pipelines, REST APIs, dataset curation, and annotation design',
+    ],
     links: [],
   },
 ]
@@ -455,11 +459,11 @@ export const experience: ExperienceItem[] = [
   {
     id: 'oakland',
     org: 'Oakland University NLP Lab',
-    role: 'Research Intern',
+    role: 'Research Assistant',
     period: 'May 2026 to present',
-    note: 'Leading a benchmark that rates health claims by potential harm.',
-    detail: 'I proposed the direction and lead it with a graduate mentor in Dr. Weicheng Ma’s lab.',
-    highlights: ['Proposed and leads the project', 'About 150,000 fact-checks screened to 199 candidates'],
+    note: 'Helping build a dataset of mental health claims, rated for both accuracy and potential harm.',
+    detail: 'In Dr. Weicheng Ma’s lab, I built an AI-assisted Python pipeline that searched about 150,000 fact-checks for mental health claims. With other sources added, then screening and lab review, the final set has 199 claims.',
+    highlights: ['199-claim dataset, ready for expert rating', 'AI-assisted pipeline over about 150,000 fact-checks'],
   },
   {
     id: 'cheng-lab',

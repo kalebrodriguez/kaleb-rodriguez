@@ -62,7 +62,7 @@ for (const n of list) {
 }
 const pretty: Record<string, string> = {
   'research/neuropd': 'NeuroPD', 'research/mitophagy': 'Mitophagy review', 'research/operational-parallels': 'Neurons and ML',
-  'research/cjd-bibliometrics': 'CJD biomarkers', 'research/hemolytic-peptides': 'Hemolytic peptides', 'research/health-misinfo': 'Health claims',
+  'research/cjd-bibliometrics': 'CJD biomarkers', 'research/hemolytic-peptides': 'Hemolytic peptides', 'research/health-misinfo': 'Mental health claims',
   'experience/tropics-lab': 'USF TROPICS Lab', 'experience/oakland': 'Oakland NLP Lab', 'experience/cheng-lab': 'USF Cheng Lab',
   'experience/thinkneuro': 'ThinkNeuro', 'experience/mit-csail': 'MIT CSAIL', 'experience/koria-lab': 'USF Koria Lab',
   'experience/nasa-genelab': 'NASA GeneLab', 'experience/adventhealth': 'AdventHealth', 'leadership/back-on-track': 'Back on Track',
