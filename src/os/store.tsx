@@ -90,7 +90,7 @@ function reducer(s: State, a: Action): State {
 }
 
 const KEY = 'kaleb-desktop-v1'
-const defaults: Prefs = { look: 'unix', palette: { unix: 'bay', xp: 'blue' }, wallpaper: { unix: 'neurons', xp: 'day' }, positions: { unix: {}, xp: {} } }
+const defaults: Prefs = { look: 'xp', palette: { unix: 'bay', xp: 'blue' }, wallpaper: { unix: 'neurons', xp: 'day' }, positions: { unix: {}, xp: {} } }
 
 function init(): State {
   let prefs = defaults, nodes = baseNodes
@@ -99,7 +99,7 @@ function init(): State {
     if (saved) {
       const p = saved.prefs ?? {}
       prefs = {
-        look: p.look === 'xp' ? 'xp' : 'unix',
+        look: p.look === 'unix' ? 'unix' : 'xp',
         palette: { ...defaults.palette, ...p.palette },
         wallpaper: { ...defaults.wallpaper, ...p.wallpaper },
         positions: { unix: { ...p.positions?.unix }, xp: { ...p.positions?.xp } },

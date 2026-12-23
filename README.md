@@ -10,9 +10,9 @@ the browser, with a plain one-page version for anyone in a hurry.
 The same windows, files, and apps can wear either look. Visitors switch in the
 Style manager; `?look=unix` and `?look=xp` link to one directly.
 
-- **Unix** (default): early-90s workstation, with a menu bar, front panel, and
+- **Unix**: early-90s workstation, with a menu bar, front panel, and
   four workspaces.
-- **XP**: 2001-style taskbar, start menu, and task panes.
+- **XP** (default): 2001-style taskbar, start menu, and task panes.
 
 `#plain` shows everything on one page. `#resume` shows the printable resume.
 
