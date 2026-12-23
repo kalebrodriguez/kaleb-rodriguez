@@ -143,7 +143,7 @@ export const projects: Project[] = [
     status: 'active',
     kind: 'Product · pitch-competition winner',
     summary:
-      'An AI daily companion for people living with dementia, paired with a live dashboard that keeps family caregivers in the loop.',
+      'An AI daily companion for people living with dementia, paired with a live dashboard that keeps family caregivers in the loop. Also known as Wayfind.',
     detail:
       'Voice reminders, fall detection, and real-time patient–caregiver sync — designed to run without a traditional backend so families can actually deploy it. Won 1st Place and Best Presenter in the Health and Wellness track at the 2026 Amgen STEM Entrepreneurship Camp, where I was technical lead of a five-person team.',
     highlights: [
@@ -391,7 +391,7 @@ export const updates: Update[] = [
   { id: 'sccurs', date: 'Nov 2026', source: 'SDSU SCCURS', title: 'Presented the PINK1/Parkin mitophagy poster at SCCURS', href: 'https://doi.org/10.21203/rs.3.rs-10308858/v1' },
   { id: 'mhacks', date: 'Oct 2026', source: 'MHacks', title: 'Built One Market, a real-time market of 1M trading actors, at MHacks', href: 'https://one-market.tech' },
   { id: 'tropics', date: 'Sep 2026', source: 'USF', title: 'Joined the TROPICS Lab to work on measuring blood flow in the brain with light' },
-  { id: 'amgen', date: 'Jun 2026', source: 'Amgen', title: 'DigitalTwin won 1st Place and Best Presenter at the Amgen STEM Entrepreneurship Camp', href: 'https://github.com/kalebrodriguez/digital-twin-1' },
+  { id: 'amgen', date: 'Jun 2026', source: 'Amgen', title: 'DigitalTwin (Wayfind) won 1st Place and Best Presenter at the Amgen STEM Entrepreneurship Camp', href: 'https://github.com/kalebrodriguez/digital-twin-1' },
 ]
 
 export const experience: ExperienceItem[] = [
@@ -531,7 +531,7 @@ export const skills = {
 }
 
 export const awards = [
-  'Amgen STEM Entrepreneurship Camp: 1st Place and Best Presenter, Health and Wellness (2026)',
+  'Amgen STEM Entrepreneurship Camp: 1st Place and Best Presenter in Health and Wellness, for DigitalTwin / Wayfind (2026)',
   'TYE Tampa Bay: Finalist, Posture+ (2026)',
   'TSA Biotechnology Design: 7th Place, Florida (2026)',
   'HOSA Regional CPR / First Aid: 1st Place, state qualifier',
